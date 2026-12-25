@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runny Fingers</title>
+<meta name="description" content="An endless runner where your hand does the running. Tap the beat, tilt to dodge, and mind the giant cat. Coming soon to Android.">
+<meta property="og:title" content="Runny Fingers">
+<meta property="og:description" content="An endless runner where your hand does the running. Coming soon to Android.">
+<meta property="og:image" content="assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5f8a80">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" as="image" href="assets/hand.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="stage" id="stage">
+  <canvas id="desk" aria-hidden="true"></canvas>
+  <nav aria-label="Main"><a href="#how">How to play</a><a href="#desk-tour">The desk</a><a href="#who">Characters</a></nav>
+  <div class="title">
+    <h1 class="gold">Runny<br>Fingers</h1>
+    <p>An endless runner where your hand does the running.</p>
+    <span class="cta" data-play>Coming soon to Google Play</span>
+  </div>
+  <div id="hand" role="img" aria-label="A hand running on two fingers across a desk"></div>
+  <div class="pads">
+    <button id="left" class="next" aria-label="Tap left">L</button>
+    <button id="right" aria-label="Tap right">R</button>
+    <div class="score"><b id="dist">0 m</b><span id="msg">Tap L, R, L, R to run</span></div>
+  </div>
+</header>
+
+<main>
+<section class="band how" id="how">
+  <div class="in">
+    <div>
+      <h2>Three moves. Two thumbs.</h2>
+      <ul class="moves">
+        <li>
+          <svg viewBox="0 0 118 70" aria-hidden="true"><rect x="3" y="3" width="112" height="64" rx="13" fill="#1b1026"/><circle cx="29" cy="35" r="15" fill="#ffd43c"/><circle cx="89" cy="35" r="13" fill="none" stroke="#fff" stroke-width="4"/></svg>
+          <div><h3>Tap left, right to run</h3><p>Every tap is a step. Drum faster and you run faster. Keep it steady and your score multiplies, up to five times.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 118 70" aria-hidden="true"><g transform="rotate(-17 59 35)"><rect x="14" y="10" width="90" height="50" rx="11" fill="#1b1026"/><rect x="24" y="17" width="70" height="36" rx="5" fill="#3a86ff"/></g></svg>
+          <div><h3>Tilt to steer</h3><p>Lean your phone to weave around mugs, toy cars and alarm clocks.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 118 70" aria-hidden="true"><rect x="3" y="3" width="112" height="64" rx="13" fill="#1b1026"/><circle cx="29" cy="35" r="15" fill="#ffd43c"/><circle cx="89" cy="35" r="15" fill="#ffd43c"/></svg>
+          <div><h3>Both thumbs to jump</h3><p>Hop the pencils. When the dash meter is full, hold both thumbs and race off on tiny rollerskates.</p></div>
+        </li>
+      </ul>
+    </div>
+    <video controls playsinline preload="none" poster="assets/trailer.jpg" aria-label="Runny Fingers trailer, 24 seconds"><source src="assets/trailer.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="cat">
+  <img src="assets/cat.webp" alt="A giant ginger cat staring down at a hand running across the desk" loading="lazy">
+  <div><h2>You get three lives. The cat doesn't care.</h2><p>Every so often a giant cat turns up and slams its paws across your lanes. Watch for the shadow, pick the gap, and get past it to win a mystery box.</p></div>
+</section>
+
+<section class="band places" id="desk-tour">
+  <div class="in">
+    <h2>It's a long desk</h2>
+    <p>It starts between the books. It doesn't stay there.</p>
+    <div class="shots">
+      <figure><img src="assets/fly.webp" alt="The hand flying like a bird over a kitchen floor, past a fan and balloons" loading="lazy"><figcaption><b>Then the desk runs out</b>Leap off the edge, turn into a bird and flap past the fans to the next one.</figcaption></figure>
+      <figure><img src="assets/skate.webp" alt="A tiger-striped hand doing a trick on a rainbow skateboard" loading="lazy"><figcaption><b>Finger skateboards</b>Grab a board, jump, and land the trick.</figcaption></figure>
+      <figure><img src="assets/ice.webp" alt="The hand sliding along an ice track between snowmen" loading="lazy"><figcaption><b>Ice</b>No grip and no rhythm. Tilt, drift and miss the snowmen.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band who" id="who">
+  <div class="in">
+    <h2>So whose hand is it?</h2>
+    <p>Pick one of six, then dress the hand up with skins, sleeves, nail polish, rings and very small shoes.</p>
+    <ul class="cast">
+      <li style="background:#ff9f45"><img src="assets/max.webp" alt="" loading="lazy"><div><h3>Max</h3><p>The original desk runner. Hoodie up, headphones on.</p></div></li>
+      <li style="background:#5cc8e6"><img src="assets/lily.webp" alt="" loading="lazy"><div><h3>Lily</h3><p>Pigtails, bows and the fastest thumbs in class.</p></div></li>
+      <li style="background:#f0b429"><img src="assets/grizelda.webp" alt="" loading="lazy"><div><h3>Granny Grizelda</h3><p>A cackling old witch who knits at 200 taps a minute.</p></div></li>
+      <li style="background:#8e6bf0"><img src="assets/rocky.webp" alt="" loading="lazy"><div><h3>Rocky Riff</h3><p>Rock star. Plays every gig with two fingers.</p></div></li>
+      <li style="background:#4aa58f"><img src="assets/coral.webp" alt="" loading="lazy"><div><h3>Captain Coral</h3><p>Sails the seven desks with her parrot, Pickles.</p></div></li>
+      <li style="background:#ff6f61"><img src="assets/bolt.webp" alt="" loading="lazy"><div><h3>Bolt-9</h3><p>A running robot. Never misses a beat.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band end">
+  <h2 class="gold">Warm up your thumbs</h2>
+  <p>Runny Fingers is coming to Android. It plays offline, with no ads, no accounts and nothing to buy.</p>
+  <span class="cta" data-play>Coming soon to Google Play</span>
+</section>
+</main>
+
+<footer><div class="in"><img src="assets/logo-horizontal-white.svg" alt="Dusty Drive Studio"><a href="privacy/index.html">Privacy policy</a><span>© 2026 Dusty Drive Studio</span></div></footer>
+
+<script>
+{
+// Paste your Google Play link between the quotes on launch day: every "Coming soon" becomes a button.
+const PLAY_URL = "";
+if (PLAY_URL) for (const s of document.querySelectorAll("[data-play]")) {
+  const a = document.createElement("a"); a.className = "cta"; a.href = PLAY_URL; a.textContent = "Get it on Google Play"; s.replaceWith(a);
+}
+
+const $ = id => document.getElementById(id);
+const stage = $("stage"), hand = $("hand"), cv = $("desk"), g = cv.getContext("2d"), pads = [$("left"), $("right")];
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const TIERS = [["", "#fff"], ["", "#fff"], ["x2 Sparks!", "#ffd43c"], ["x3 On fire!", "#ff8a1f"], ["x4 Lightning!", "#bff0ff"], ["x5 Rainbow rush!", ""]];
+let w = 0, h = 0, top = 0, phase = 0, goal = 0, next = 0, good = 0, tier = 1, lastTap = 0, touched = false, bits = [], prev = 0, live = false, seen = true;
+
+function size() {
+  const d = Math.min(devicePixelRatio || 1, 2);
+  w = stage.clientWidth; h = stage.clientHeight; cv.width = w * d; cv.height = h * d; g.setTransform(d, 0, 0, d, 0, 0);
+  top = h - Math.max(190, h * .27);                       // where the desk starts
+  hand.style.top = top + 62 - hand.clientHeight * .955 + "px";  // fingertips on the wood
+  draw();
+}
+const metres = () => phase / 6 * .45;
+const colour = () => tier === 5 ? `hsl(${performance.now() / 4 % 360} 100% 65%)` : TIERS[tier][1];
+
+function draw() {
+  const x0 = metres() * 260;
+  g.clearRect(0, 0, w, h);
+  // ruler along the back of the desk: it measures how far you've run
+  g.fillStyle = "#f7f3e8"; g.fillRect(0, top - 26, w, 30);
+  g.fillStyle = "#1b1026"; g.font = "600 13px Fredoka, sans-serif"; g.textAlign = "center";
+  const step = 26, tip = hand.offsetLeft + hand.clientWidth * .12;  // the mark under the front finger is the distance run
+  for (let n = Math.max(0, Math.floor((x0 + tip - w) / step) - 1), x; (x = tip + x0 - n * step) > -40; n++) {
+    const big = n % 10 === 0;
+    g.fillRect(x, top - 26, 2, big ? 15 : n % 5 ? 6 : 10);
+    if (big) g.fillText(n / 10 + " m", x, top + 1);
+  }
+  // planks
+  const rows = 4, ph = (h - top - 4) / rows;
+  for (let r = 0; r < rows; r++) {
+    const y = top + 4 + r * ph, len = 520 + r * 90, o = (x0 * (1 + r * .06) + r * 210) % len;
+    for (let x = o - len; x < w; x += len) {
+      const k = Math.abs(Math.round((x - x0) / len) + r) % 3;
+      g.fillStyle = ["#b4602f", "#a95729", "#bd6a38"][k]; g.fillRect(x, y, len, ph);
+      g.fillStyle = "#6f3417"; g.fillRect(x, y, 3, ph);
+      g.fillStyle = "#8f4720"; for (let s = 0; s < 3; s++) g.fillRect(x + 40 + s * 130, y + ph * (.25 + s * .22), 90 + s * 25, 2);
+    }
+    g.fillStyle = "#6f3417"; g.fillRect(0, y, w, 3);
+  }
+  // the hand's shadow, and the streak
+  const b = { x: hand.offsetLeft + hand.clientWidth * .12, y: top + 60 };
+  g.fillStyle = "#3a180866"; g.beginPath(); g.ellipse(b.x + hand.clientWidth * .13, b.y + 6, hand.clientWidth * .17, 13, 0, 0, 7); g.fill();
+  if (tier > 1) {
+    const c = g.createRadialGradient(b.x, b.y, 0, b.x, b.y, 210); c.addColorStop(0, colour()); c.addColorStop(1, "transparent");
+    g.globalCompositeOperation = "lighter"; g.globalAlpha = .45; g.fillStyle = c; g.fillRect(b.x - 210, top + 4, 420, h - top); g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+  }
+  for (const p of bits) { g.globalAlpha = Math.max(0, p.t); g.fillStyle = p.c; g.beginPath(); g.arc(p.x, p.y, p.r * p.t + 1, 0, 7); g.fill(); }
+  g.globalAlpha = 1;
+  const f = ((Math.round(phase) % 12) + 12) % 12;
+  hand.style.backgroundPosition = `${f % 3 * 50}% ${Math.floor(f / 3) * 100 / 3}%`;
+}
+
+function frame(now) {
+  const dt = Math.min(.05, (now - prev) / 1000); prev = now;
+  const before = phase; phase += (goal - phase) * Math.min(1, dt * 13); if (goal - phase < .02) phase = goal;
+  const moved = (phase - before) / 6 * .45 * 260;
+  for (const p of bits) { p.x += p.vx * dt + moved; p.y += p.vy * dt; p.vy += 500 * dt; p.t -= dt * 1.5; }
+  bits = bits.filter(p => p.t > 0);
+  if (touched && tier > 1 && now - lastTap > 1600) { tier = 1; good = 0; $("msg").textContent = "Lost the beat. Go again"; }
+  draw();
+  $("dist").textContent = Math.max(0, metres()).toFixed(1).replace(".0", "") + " m";
+  if (seen && (phase !== goal || bits.length || tier > 1)) requestAnimationFrame(frame); else live = false;
+}
+function wake() { if (!live) { live = true; prev = performance.now(); requestAnimationFrame(frame); } }
+
+function step(side) {
+  goal += 6; next = 1 - side;
+  pads.forEach((p, i) => p.classList.toggle("next", i === next));
+  if (tier > 1) for (let i = 0; i < 5 * tier; i++) bits.push({ x: hand.offsetLeft + hand.clientWidth * .12, y: top + 56, vx: 60 + Math.random() * 380, vy: -60 - Math.random() * 230, r: 2 + Math.random() * 5, t: .6 + Math.random() * .5, c: colour() });
+  wake();
+}
+function tap(side) {
+  if (!touched) { touched = true; goal = phase = 0; next = side; tier = 1; good = 0; }
+  const p = pads[side]; p.classList.add("hit"); setTimeout(() => p.classList.remove("hit"), 90);
+  lastTap = performance.now();
+  if (side !== next) {
+    tier = 1; good = 0; $("msg").textContent = "Tripped! Swap thumbs";
+    hand.classList.remove("trip"); void hand.offsetWidth; hand.classList.add("trip"); wake(); return;
+  }
+  good++;
+  const t = Math.min(5, 1 + Math.floor(good / 10));
+  if (t !== tier) { tier = t; $("msg").textContent = TIERS[t][0]; } else if (tier === 1) $("msg").textContent = good < 4 ? "Keep going" : "Hold that beat";
+  step(side);
+}
+pads.forEach((p, i) => {
+  p.addEventListener("pointerdown", e => { e.preventDefault(); tap(i); });
+  p.addEventListener("click", e => { if (e.detail === 0) tap(i); });  // keyboard and screen readers
+});
+addEventListener("keydown", e => {
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || !seen) return;
+  const i = { a: 0, arrowleft: 0, d: 1, arrowright: 1 }[e.key.toLowerCase()];
+  if (i !== undefined) { e.preventDefault(); tap(i); }
+});
+const eye = new IntersectionObserver(v => { seen = v[0].isIntersecting; if (seen) wake(); }); eye.observe(stage);
+const fit = new ResizeObserver(size); fit.observe(stage);
+document.fonts.ready.then(draw);
+if (matchMedia("(hover: hover)").matches) $("msg").textContent = "Tap L, R, L, R to run, or use the arrow keys";
+// a short run on arrival, so it's clear what the hand does
+if (!calm) { let n = 0; goal = phase = -54; const id = setInterval(() => { if (touched || ++n > 9) return clearInterval(id); step(n % 2 ? 0 : 1); if (n === 9) { next = 0; pads[0].classList.add("next"); pads[1].classList.remove("next"); } }, 190); }
+}
+</script>
+</body>
+</html>
